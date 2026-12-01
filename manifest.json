@@ -21,11 +21,11 @@
     "notes": "H2 1.27: oporavak uredjaja koji ne odgovaraju (ponovno pridruzivanje) i dogadjaji dostupnosti"
   },
   "gateway_gen3": {
-    "version": "2.19.5",
-    "url": "https://raw.githubusercontent.com/smarty-srb/smarty-releases/main/firmware/gateway_gen3/smarty_gateway_gen3_2.19.5.bin",
-    "md5": "4f3dde0a34a1555bed667cdb040bfa45",
-    "size": 1691904,
-    "notes": "Gateway 2.19.5 (Zigbee): dnevnik dogadjaja dostupnosti i upozorenje kad uredjaj ne odgovara"
+    "version": "2.19.7",
+    "url": "https://raw.githubusercontent.com/smarty-srb/smarty-releases/main/firmware/gateway_gen3/smarty_gateway_gen3_2.19.7.bin",
+    "md5": "868f307ae38f75962840808c9422e668",
+    "size": 1691968,
+    "notes": "Gateway 2.19.7 (Zigbee): dnevnik dogadjaja stize u celosti i preko clouda (slanje po jedan red)"
   },
   "node_s": {
     "version": "2.2.0",
@@ -35,10 +35,10 @@
     "notes": "Node S 2.2.0: OTA sa proverom md5 i velicine, povratak na stari firmver ako novi ne proradi"
   },
   "gateway_zb_mini": {
-    "version": "2.19.6",
-    "url": "https://raw.githubusercontent.com/smarty-srb/smarty-releases/main/firmware/gateway_zb_mini/smarty_gateway_zb_mini_2.19.6.bin",
-    "md5": "d6e8375cae35ccb68bcb0bd1db71fc81",
-    "size": 1679360,
-    "notes": "Gateway 2.19.6 (ZB mini): samo Zigbee i Wi-Fi, bez Ethernet-a i RS485 (ESP32-C6-Zero + ESP32-H2-Zero)"
+    "version": "2.19.7",
+    "url": "https://raw.githubusercontent.com/smarty-srb/smarty-releases/main/firmware/gateway_zb_mini/smarty_gateway_zb_mini_2.19.7.bin",
+    "md5": "6f9ad998552fb767fd2c974778d7b560",
+    "size": 1679440,
+    "notes": "Gateway 2.19.7 (ZB mini): dnevnik dogadjaja stize u celosti i preko clouda (slanje po jedan red)"
   }
 }
