@@ -1,10 +1,10 @@
 {
   "gateway": {
-    "version": "2.19.4",
-    "url": "https://raw.githubusercontent.com/smarty-srb/smarty-releases/main/firmware/gateway/smarty_gateway_2.19.4.bin",
-    "md5": "cbd30be9491fa483585bdafe6f6e782c",
-    "size": 1650640,
-    "notes": "Gateway 2.19.4: stabilan spisak uredjaja, preuzimanje H2 firmvera preko HTTPS-a, nema skracenih poruka o novoj verziji"
+    "version": "2.19.8",
+    "url": "https://raw.githubusercontent.com/smarty-srb/smarty-releases/main/firmware/gateway/smarty_gateway_2.19.8.bin",
+    "md5": "45dc4b2656a50e958049c0f6e4b0523c",
+    "size": 1651376,
+    "notes": "Gateway 2.19.8: ispravljene prazne poruke ka serveru (stanje releja, ota_status, pong); ukljucuje i stabilan RS485 bez Wi-Fi mreze"
   },
   "panel_gen2": {
     "version": "1.1.9",
@@ -21,11 +21,11 @@
     "notes": "H2 1.27: oporavak uredjaja koji ne odgovaraju (ponovno pridruzivanje) i dogadjaji dostupnosti"
   },
   "gateway_gen3": {
-    "version": "2.19.7",
-    "url": "https://raw.githubusercontent.com/smarty-srb/smarty-releases/main/firmware/gateway_gen3/smarty_gateway_gen3_2.19.7.bin",
-    "md5": "868f307ae38f75962840808c9422e668",
-    "size": 1691968,
-    "notes": "Gateway 2.19.7 (Zigbee): dnevnik dogadjaja stize u celosti i preko clouda (slanje po jedan red)"
+    "version": "2.19.8",
+    "url": "https://raw.githubusercontent.com/smarty-srb/smarty-releases/main/firmware/gateway_gen3/smarty_gateway_gen3_2.19.8.bin",
+    "md5": "2b666aa0e2c3ec3515eb704605341753",
+    "size": 1692864,
+    "notes": "Gateway 2.19.8 (Zigbee): ispravljene prazne poruke ka serveru (stanje releja, ota_status, pong)"
   },
   "node_s": {
     "version": "2.2.0",
@@ -35,10 +35,10 @@
     "notes": "Node S 2.2.0: OTA sa proverom md5 i velicine, povratak na stari firmver ako novi ne proradi"
   },
   "gateway_zb_mini": {
-    "version": "2.19.7",
-    "url": "https://raw.githubusercontent.com/smarty-srb/smarty-releases/main/firmware/gateway_zb_mini/smarty_gateway_zb_mini_2.19.7.bin",
-    "md5": "6f9ad998552fb767fd2c974778d7b560",
-    "size": 1679440,
-    "notes": "Gateway 2.19.7 (ZB mini): dnevnik dogadjaja stize u celosti i preko clouda (slanje po jedan red)"
+    "version": "2.19.8",
+    "url": "https://raw.githubusercontent.com/smarty-srb/smarty-releases/main/firmware/gateway_zb_mini/smarty_gateway_zb_mini_2.19.8.bin",
+    "md5": "7e5387717808b2d2e22c3c989dad069a",
+    "size": 1680416,
+    "notes": "Gateway 2.19.8 (ZB mini): ispravljene prazne poruke ka serveru (stanje releja, ota_status, pong)"
   }
 }
