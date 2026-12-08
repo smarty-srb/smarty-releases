@@ -1,10 +1,10 @@
 {
   "gateway": {
-    "version": "2.19.8",
-    "url": "https://raw.githubusercontent.com/smarty-srb/smarty-releases/main/firmware/gateway/smarty_gateway_2.19.8.bin",
-    "md5": "45dc4b2656a50e958049c0f6e4b0523c",
-    "size": 1651376,
-    "notes": "Gateway 2.19.8: ispravljene prazne poruke ka serveru (stanje releja, ota_status, pong); ukljucuje i stabilan RS485 bez Wi-Fi mreze"
+    "version": "2.19.9",
+    "url": "https://raw.githubusercontent.com/smarty-srb/smarty-releases/main/firmware/gateway/smarty_gateway_2.19.9.bin",
+    "md5": "21da1aa499adafd0d7736332fbc24ec0",
+    "size": 1651808,
+    "notes": "2.19.9: razlog poslednjeg restarta (poweron/brownout/panic/watchdog) u gateway_hello i dnevniku dogadjaja"
   },
   "panel_gen2": {
     "version": "1.1.9",
@@ -21,11 +21,11 @@
     "notes": "H2 1.28: uredjaji koji izgube vezu mogu sami da se vrate u mrezu (TC rejoin), dnevnik suseda i promena adrese"
   },
   "gateway_gen3": {
-    "version": "2.19.8",
-    "url": "https://raw.githubusercontent.com/smarty-srb/smarty-releases/main/firmware/gateway_gen3/smarty_gateway_gen3_2.19.8.bin",
-    "md5": "2b666aa0e2c3ec3515eb704605341753",
-    "size": 1692864,
-    "notes": "Gateway 2.19.8 (Zigbee): ispravljene prazne poruke ka serveru (stanje releja, ota_status, pong)"
+    "version": "2.19.9",
+    "url": "https://raw.githubusercontent.com/smarty-srb/smarty-releases/main/firmware/gateway_gen3/smarty_gateway_gen3_2.19.9.bin",
+    "md5": "7ced27007c103ffe976053d55f59be6e",
+    "size": 1693328,
+    "notes": "2.19.9: razlog poslednjeg restarta (poweron/brownout/panic/watchdog) u gateway_hello i dnevniku dogadjaja"
   },
   "node_s": {
     "version": "2.2.0",
@@ -35,10 +35,10 @@
     "notes": "Node S 2.2.0: OTA sa proverom md5 i velicine, povratak na stari firmver ako novi ne proradi"
   },
   "gateway_zb_mini": {
-    "version": "2.19.8",
-    "url": "https://raw.githubusercontent.com/smarty-srb/smarty-releases/main/firmware/gateway_zb_mini/smarty_gateway_zb_mini_2.19.8.bin",
-    "md5": "7e5387717808b2d2e22c3c989dad069a",
-    "size": 1680416,
-    "notes": "Gateway 2.19.8 (ZB mini): ispravljene prazne poruke ka serveru (stanje releja, ota_status, pong)"
+    "version": "2.19.9",
+    "url": "https://raw.githubusercontent.com/smarty-srb/smarty-releases/main/firmware/gateway_zb_mini/smarty_gateway_zb_mini_2.19.9.bin",
+    "md5": "9a04a0711db973efb584c3d91c35d83f",
+    "size": 1680928,
+    "notes": "2.19.9: razlog poslednjeg restarta (poweron/brownout/panic/watchdog) u gateway_hello i dnevniku dogadjaja"
   }
 }
