@@ -1,10 +1,10 @@
 {
   "gateway": {
-    "version": "2.19.9",
-    "url": "https://raw.githubusercontent.com/smarty-srb/smarty-releases/main/firmware/gateway/smarty_gateway_2.19.9.bin",
-    "md5": "21da1aa499adafd0d7736332fbc24ec0",
+    "version": "2.19.10",
+    "url": "https://raw.githubusercontent.com/smarty-srb/smarty-releases/main/firmware/gateway/smarty_gateway_2.19.10.bin",
+    "md5": "d633829e9d6fd0eee9901e054c7c370c",
     "size": 1651808,
-    "notes": "2.19.9: razlog poslednjeg restarta (poweron/brownout/panic/watchdog) u gateway_hello i dnevniku dogadjaja"
+    "notes": "2.19.10: Zigbee (H2) azuriranje vise ne obara gateway; razlog poslednjeg restarta u gateway_hello"
   },
   "panel_gen2": {
     "version": "1.1.9",
@@ -21,11 +21,11 @@
     "notes": "H2 1.28: uredjaji koji izgube vezu mogu sami da se vrate u mrezu (TC rejoin), dnevnik suseda i promena adrese"
   },
   "gateway_gen3": {
-    "version": "2.19.9",
-    "url": "https://raw.githubusercontent.com/smarty-srb/smarty-releases/main/firmware/gateway_gen3/smarty_gateway_gen3_2.19.9.bin",
-    "md5": "7ced27007c103ffe976053d55f59be6e",
-    "size": 1693328,
-    "notes": "2.19.9: razlog poslednjeg restarta (poweron/brownout/panic/watchdog) u gateway_hello i dnevniku dogadjaja"
+    "version": "2.19.10",
+    "url": "https://raw.githubusercontent.com/smarty-srb/smarty-releases/main/firmware/gateway_gen3/smarty_gateway_gen3_2.19.10.bin",
+    "md5": "9ed2c814499dc29da4ff0d08d25a6a79",
+    "size": 1693568,
+    "notes": "2.19.10: Zigbee (H2) azuriranje vise ne obara gateway; razlog poslednjeg restarta u gateway_hello"
   },
   "node_s": {
     "version": "2.2.0",
