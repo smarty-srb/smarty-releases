@@ -14,11 +14,11 @@
     "notes": "Panel 1.1.9: belezi razlog restarta (struja, watchdog, pad) i trajanje rada; prikaz u podesavanjima"
   },
   "zigbee_h2": {
-    "version": "1.28",
-    "url": "https://raw.githubusercontent.com/smarty-srb/smarty-releases/main/firmware/zigbee_h2/smarty_zb_h2_1.28.bin",
-    "md5": "bfd99d5b9cfba425903e65992eb445e0",
+    "version": "1.29",
+    "url": "https://raw.githubusercontent.com/smarty-srb/smarty-releases/main/firmware/zigbee_h2/smarty_zb_h2_1.29.bin",
+    "md5": "9b04b38bc2ee15cc14fb0aed68327f90",
     "size": 789616,
-    "notes": "H2 1.28: uredjaji koji izgube vezu mogu sami da se vrate u mrezu (TC rejoin), dnevnik suseda i promena adrese"
+    "notes": "H2 1.29: nove Zigbee mreze se prave na kanalu 25 (van Wi-Fi kanala 1-11); postojece mreze ostaju na svom kanalu"
   },
   "gateway_gen3": {
     "version": "2.19.10",
