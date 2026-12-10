@@ -1,10 +1,10 @@
 {
   "gateway": {
-    "version": "2.19.10",
-    "url": "https://raw.githubusercontent.com/smarty-srb/smarty-releases/main/firmware/gateway/smarty_gateway_2.19.10.bin",
-    "md5": "d633829e9d6fd0eee9901e054c7c370c",
+    "version": "2.19.11",
+    "url": "https://raw.githubusercontent.com/smarty-srb/smarty-releases/main/firmware/gateway/smarty_gateway_2.19.11.bin",
+    "md5": "0d034fdbf15291a3ad3d16182cdd6b7f",
     "size": 1651808,
-    "notes": "2.19.10: Zigbee (H2) azuriranje vise ne obara gateway; razlog poslednjeg restarta u gateway_hello"
+    "notes": "2.19.11: gateway javlja Zigbee cipu kanal Wi-Fi rutera; upozorenje u aplikaciji kad se Zigbee i Wi-Fi kanal sukobljavaju"
   },
   "panel_gen2": {
     "version": "1.1.9",
@@ -14,18 +14,18 @@
     "notes": "Panel 1.1.9: belezi razlog restarta (struja, watchdog, pad) i trajanje rada; prikaz u podesavanjima"
   },
   "zigbee_h2": {
-    "version": "1.29",
-    "url": "https://raw.githubusercontent.com/smarty-srb/smarty-releases/main/firmware/zigbee_h2/smarty_zb_h2_1.29.bin",
-    "md5": "9b04b38bc2ee15cc14fb0aed68327f90",
-    "size": 789616,
-    "notes": "H2 1.29: nove Zigbee mreze se prave na kanalu 25 (van Wi-Fi kanala 1-11); postojece mreze ostaju na svom kanalu"
+    "version": "1.30",
+    "url": "https://raw.githubusercontent.com/smarty-srb/smarty-releases/main/firmware/zigbee_h2/smarty_zb_h2_1.30.bin",
+    "md5": "74bb0683026ddbde70e0b41319d6e307",
+    "size": 790608,
+    "notes": "H2 1.30: nova Zigbee mreza bira kanal koji se ne sukobljava sa Wi-Fi kanalom rutera; postojece mreze sa uredjajima se ne diraju (samo upozorenje)"
   },
   "gateway_gen3": {
-    "version": "2.19.10",
-    "url": "https://raw.githubusercontent.com/smarty-srb/smarty-releases/main/firmware/gateway_gen3/smarty_gateway_gen3_2.19.10.bin",
-    "md5": "9ed2c814499dc29da4ff0d08d25a6a79",
-    "size": 1693568,
-    "notes": "2.19.10: Zigbee (H2) azuriranje vise ne obara gateway; razlog poslednjeg restarta u gateway_hello"
+    "version": "2.19.11",
+    "url": "https://raw.githubusercontent.com/smarty-srb/smarty-releases/main/firmware/gateway_gen3/smarty_gateway_gen3_2.19.11.bin",
+    "md5": "1a4c79ad66cf0c43ad887661f34aab21",
+    "size": 1694144,
+    "notes": "2.19.11: gateway javlja Zigbee cipu kanal Wi-Fi rutera; upozorenje u aplikaciji kad se Zigbee i Wi-Fi kanal sukobljavaju"
   },
   "node_s": {
     "version": "2.2.0",
@@ -35,10 +35,10 @@
     "notes": "Node S 2.2.0: OTA sa proverom md5 i velicine, povratak na stari firmver ako novi ne proradi"
   },
   "gateway_zb_mini": {
-    "version": "2.19.9",
-    "url": "https://raw.githubusercontent.com/smarty-srb/smarty-releases/main/firmware/gateway_zb_mini/smarty_gateway_zb_mini_2.19.9.bin",
-    "md5": "9a04a0711db973efb584c3d91c35d83f",
-    "size": 1680928,
-    "notes": "2.19.9: razlog poslednjeg restarta (poweron/brownout/panic/watchdog) u gateway_hello i dnevniku dogadjaja"
+    "version": "2.19.11",
+    "url": "https://raw.githubusercontent.com/smarty-srb/smarty-releases/main/firmware/gateway_zb_mini/smarty_gateway_zb_mini_2.19.11.bin",
+    "md5": "7f9c8b33de3d949dd87bae27019fdec5",
+    "size": 1681760,
+    "notes": "2.19.11: gateway javlja Zigbee cipu kanal Wi-Fi rutera; upozorenje u aplikaciji kad se Zigbee i Wi-Fi kanal sukobljavaju"
   }
 }
