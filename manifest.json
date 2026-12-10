@@ -14,11 +14,11 @@
     "notes": "Panel 1.1.9: belezi razlog restarta (struja, watchdog, pad) i trajanje rada; prikaz u podesavanjima"
   },
   "zigbee_h2": {
-    "version": "1.30",
-    "url": "https://raw.githubusercontent.com/smarty-srb/smarty-releases/main/firmware/zigbee_h2/smarty_zb_h2_1.30.bin",
-    "md5": "74bb0683026ddbde70e0b41319d6e307",
-    "size": 790608,
-    "notes": "H2 1.30: nova Zigbee mreza bira kanal koji se ne sukobljava sa Wi-Fi kanalom rutera; postojece mreze sa uredjajima se ne diraju (samo upozorenje)"
+    "version": "1.31",
+    "url": "https://raw.githubusercontent.com/smarty-srb/smarty-releases/main/firmware/zigbee_h2/smarty_zb_h2_1.31.bin",
+    "md5": "26972c6976aa02bf5cacd107a84570f3",
+    "size": 791216,
+    "notes": "H2 1.31: snaga Zigbee predajnika na maksimum (+20 dBm) za veci domet; u dnevniku TX snaga i tip suseda (ruter/krajnji uredjaj)"
   },
   "gateway_gen3": {
     "version": "2.19.11",
