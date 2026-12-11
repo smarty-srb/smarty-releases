@@ -40,5 +40,12 @@
     "md5": "14ae2efabd3dddf26a55efa79d9f1cf8",
     "size": 1683072,
     "notes": "2.19.12: Smarty termostat se povezuje na Gateway i prikazuje u aplikaciji (tstat poruke i tstat_list); zb_wd gasi Zigbee relej ako termostat prestane da se javlja"
+  },
+  "thermostat": {
+    "version": "1.2.2",
+    "url": "https://raw.githubusercontent.com/smarty-srb/smarty-releases/main/firmware/thermostat/smarty_thermostat_1.2.2.bin",
+    "md5": "ac09dee972e5813f667db444fe7bd813",
+    "size": 1279616,
+    "notes": "1.2.2: novi izgled ekrana, zatamnjenje i gasenje ekrana, zastita od gasenja ploce (SW6106), kratke poruke ka Gateway-u"
   }
 }
