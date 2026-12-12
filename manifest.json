@@ -1,10 +1,10 @@
 {
   "gateway": {
-    "version": "2.19.13",
-    "url": "https://raw.githubusercontent.com/smarty-srb/smarty-releases/main/firmware/gateway/smarty_gateway_2.19.13.bin",
-    "md5": "beaab22f708edd93d51cf02d45c23174",
-    "size": 1653376,
-    "notes": "2.19.13: azuriranje se ne pokrece kad nema dovoljno memorije (umesto restarta usred preuzimanja); stanje memorije u gateway_hello; prevelika poruka lokalnog klijenta se preskace umesto da pokvari vezu"
+    "version": "2.19.14",
+    "url": "https://raw.githubusercontent.com/smarty-srb/smarty-releases/main/firmware/gateway/smarty_gateway_2.19.14.bin",
+    "md5": "09348c5e0196d10bfb7b883b303d7e33",
+    "size": 1652928,
+    "notes": "2.19.14: vracene izmene iz 2.19.13 (podaci o memoriji u gateway_hello, obrada prevelikih poruka) jer se gateway zakucavao"
   },
   "panel_gen2": {
     "version": "1.1.9",
@@ -21,11 +21,11 @@
     "notes": "H2 1.32: snimak Zigbee mreze u dnevniku vise ne sece redove"
   },
   "gateway_gen3": {
-    "version": "2.19.13",
-    "url": "https://raw.githubusercontent.com/smarty-srb/smarty-releases/main/firmware/gateway_gen3/smarty_gateway_gen3_2.19.13.bin",
-    "md5": "5d1a2bc8c93f774054e455dbb78035ff",
-    "size": 1696496,
-    "notes": "2.19.13: azuriranje se ne pokrece kad nema dovoljno memorije (umesto restarta usred preuzimanja); stanje memorije u gateway_hello; prevelika poruka lokalnog klijenta se preskace umesto da pokvari vezu"
+    "version": "2.19.14",
+    "url": "https://raw.githubusercontent.com/smarty-srb/smarty-releases/main/firmware/gateway_gen3/smarty_gateway_gen3_2.19.14.bin",
+    "md5": "f20df16a198ba60012cc7a298bb289f3",
+    "size": 1696032,
+    "notes": "2.19.14: vracene izmene iz 2.19.13 (podaci o memoriji u gateway_hello, obrada prevelikih poruka) jer se gateway zakucavao"
   },
   "node_s": {
     "version": "2.2.0",
@@ -35,11 +35,11 @@
     "notes": "Node S 2.2.0: OTA sa proverom md5 i velicine, povratak na stari firmver ako novi ne proradi"
   },
   "gateway_zb_mini": {
-    "version": "2.19.13",
-    "url": "https://raw.githubusercontent.com/smarty-srb/smarty-releases/main/firmware/gateway_zb_mini/smarty_gateway_zb_mini_2.19.13.bin",
-    "md5": "aaf65501b86328271e5cde506a3d2d9c",
-    "size": 1683648,
-    "notes": "2.19.13: azuriranje se ne pokrece kad nema dovoljno memorije (umesto restarta usred preuzimanja); stanje memorije u gateway_hello; prevelika poruka lokalnog klijenta se preskace umesto da pokvari vezu"
+    "version": "2.19.14",
+    "url": "https://raw.githubusercontent.com/smarty-srb/smarty-releases/main/firmware/gateway_zb_mini/smarty_gateway_zb_mini_2.19.14.bin",
+    "md5": "6f1c70710201293730a873d47efe6447",
+    "size": 1683328,
+    "notes": "2.19.14: vracene izmene iz 2.19.13 (podaci o memoriji u gateway_hello, obrada prevelikih poruka) jer se gateway zakucavao"
   },
   "thermostat": {
     "version": "1.2.2",
