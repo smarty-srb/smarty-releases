@@ -42,10 +42,10 @@
     "notes": "2.19.14: vracene izmene iz 2.19.13 (podaci o memoriji u gateway_hello, obrada prevelikih poruka) jer se gateway zakucavao"
   },
   "thermostat": {
-    "version": "1.2.2",
-    "url": "https://raw.githubusercontent.com/smarty-srb/smarty-releases/main/firmware/thermostat/smarty_thermostat_1.2.2.bin",
-    "md5": "ac09dee972e5813f667db444fe7bd813",
-    "size": 1279616,
-    "notes": "1.2.2: novi izgled ekrana, zatamnjenje i gasenje ekrana, zastita od gasenja ploce (SW6106), kratke poruke ka Gateway-u"
+    "version": "1.2.4",
+    "url": "https://raw.githubusercontent.com/smarty-srb/smarty-releases/main/firmware/thermostat/smarty_thermostat_1.2.4.bin",
+    "md5": "1ee515e305a969d22f74a1311ae650c4",
+    "size": 1280256,
+    "notes": "1.2.4: ispravka gasenja ploce (SW6106 odrzavanje se vise ne prekida posle jedne greske), podrska za SHT3x senzor"
   }
 }
