@@ -21,11 +21,11 @@
     "notes": "H2 1.32: snimak Zigbee mreze u dnevniku vise ne sece redove"
   },
   "gateway_gen3": {
-    "version": "2.19.14",
-    "url": "https://raw.githubusercontent.com/smarty-srb/smarty-releases/main/firmware/gateway_gen3/smarty_gateway_gen3_2.19.14.bin",
-    "md5": "f20df16a198ba60012cc7a298bb289f3",
-    "size": 1696032,
-    "notes": "2.19.14: vracene izmene iz 2.19.13 (podaci o memoriji u gateway_hello, obrada prevelikih poruka) jer se gateway zakucavao"
+    "version": "2.19.15",
+    "url": "https://raw.githubusercontent.com/smarty-srb/smarty-releases/main/firmware/gateway_gen3/smarty_gateway_gen3_2.19.15.bin",
+    "md5": "7bcc03d38494802a540baea7b8d8dbd2",
+    "size": 1698192,
+    "notes": "2.19.15: gateway na zahtev salje zapis poslednjeg pada (komanda crash_info) radi pronalazenja greske"
   },
   "node_s": {
     "version": "2.2.0",
