@@ -21,11 +21,11 @@
     "notes": "H2 1.32: snimak Zigbee mreze u dnevniku vise ne sece redove"
   },
   "gateway_gen3": {
-    "version": "2.19.15",
-    "url": "https://raw.githubusercontent.com/smarty-srb/smarty-releases/main/firmware/gateway_gen3/smarty_gateway_gen3_2.19.15.bin",
-    "md5": "7bcc03d38494802a540baea7b8d8dbd2",
-    "size": 1698192,
-    "notes": "2.19.15: gateway na zahtev salje zapis poslednjeg pada (komanda crash_info) radi pronalazenja greske"
+    "version": "2.19.16",
+    "url": "https://raw.githubusercontent.com/smarty-srb/smarty-releases/main/firmware/gateway_gen3/smarty_gateway_gen3_2.19.16.bin",
+    "md5": "71f8c219bbe879563fc10ab2578964d2",
+    "size": 1701040,
+    "notes": "Crna kutija: zapis o padu prezivi restart i cita se preko mreze; detektor zakucane glavne petlje (90 s) sa restartom; ispravljen pad pri ponovljenom azuriranju Zigbee modula"
   },
   "node_s": {
     "version": "2.2.0",
