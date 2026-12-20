@@ -21,11 +21,11 @@
     "notes": "H2 1.35: uredjaj koji je bio ugasen ispituje se ponovo cim se javi"
   },
   "gateway_gen3": {
-    "version": "2.19.19",
-    "url": "https://raw.githubusercontent.com/smarty-srb/smarty-releases/main/firmware/gateway_gen3/smarty_gateway_gen3_2.19.19.bin",
-    "md5": "66393d3e49c5f318a6cfc7d8b08d6ef9",
-    "size": 1705264,
-    "notes": "Automatsko prepoznavanje opcija Zigbee uredjaja: boja, merenja i podesavanja (uz Zigbee modul 1.34)"
+    "version": "2.19.20",
+    "url": "https://raw.githubusercontent.com/smarty-srb/smarty-releases/main/firmware/gateway_gen3/smarty_gateway_gen3_2.19.20.bin",
+    "md5": "7c1734011c324f801f8a20df55a75335",
+    "size": 1705328,
+    "notes": "Zigbee automatizacije i termostat rade i kad nema Wi-Fi mreze"
   },
   "node_s": {
     "version": "2.2.0",
