@@ -14,18 +14,18 @@
     "notes": "Panel 1.1.9: belezi razlog restarta (struja, watchdog, pad) i trajanje rada; prikaz u podesavanjima"
   },
   "zigbee_h2": {
-    "version": "1.33",
-    "url": "https://raw.githubusercontent.com/smarty-srb/smarty-releases/main/firmware/zigbee_h2/smarty_zb_h2_1.33.bin",
-    "md5": "cfd967a792c143a5bcee4b3877f272e7",
-    "size": 798560,
-    "notes": "H2 1.33: ispitivanje sta uredjaj sve podrzava i toplina bele"
+    "version": "1.34",
+    "url": "https://raw.githubusercontent.com/smarty-srb/smarty-releases/main/firmware/zigbee_h2/smarty_zb_h2_1.34.bin",
+    "md5": "24556c2bf3c9b29592004c3b775666e2",
+    "size": 812032,
+    "notes": "H2 1.34: sam cita i salje sve sto uredjaj podrzava (boja, merenja, podesavanja)"
   },
   "gateway_gen3": {
-    "version": "2.19.18",
-    "url": "https://raw.githubusercontent.com/smarty-srb/smarty-releases/main/firmware/gateway_gen3/smarty_gateway_gen3_2.19.18.bin",
-    "md5": "5c3b28343101f5871cc2d916e708c017",
-    "size": 1704224,
-    "notes": "Toplina bele za Zigbee sijalice i pregled svih opcija uredjaja (uz Zigbee modul 1.33)"
+    "version": "2.19.19",
+    "url": "https://raw.githubusercontent.com/smarty-srb/smarty-releases/main/firmware/gateway_gen3/smarty_gateway_gen3_2.19.19.bin",
+    "md5": "66393d3e49c5f318a6cfc7d8b08d6ef9",
+    "size": 1705264,
+    "notes": "Automatsko prepoznavanje opcija Zigbee uredjaja: boja, merenja i podesavanja (uz Zigbee modul 1.34)"
   },
   "node_s": {
     "version": "2.2.0",
