@@ -14,11 +14,11 @@
     "notes": "Panel 1.1.9: belezi razlog restarta (struja, watchdog, pad) i trajanje rada; prikaz u podesavanjima"
   },
   "zigbee_h2": {
-    "version": "1.34",
-    "url": "https://raw.githubusercontent.com/smarty-srb/smarty-releases/main/firmware/zigbee_h2/smarty_zb_h2_1.34.bin",
-    "md5": "24556c2bf3c9b29592004c3b775666e2",
-    "size": 812032,
-    "notes": "H2 1.34: sam cita i salje sve sto uredjaj podrzava (boja, merenja, podesavanja)"
+    "version": "1.35",
+    "url": "https://raw.githubusercontent.com/smarty-srb/smarty-releases/main/firmware/zigbee_h2/smarty_zb_h2_1.35.bin",
+    "md5": "ee36442e7fb66fa603c5da8f43c8782d",
+    "size": 812336,
+    "notes": "H2 1.35: uredjaj koji je bio ugasen ispituje se ponovo cim se javi"
   },
   "gateway_gen3": {
     "version": "2.19.19",
