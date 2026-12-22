@@ -21,11 +21,11 @@
     "notes": "H2 1.35: uredjaj koji je bio ugasen ispituje se ponovo cim se javi"
   },
   "gateway_gen3": {
-    "version": "2.19.21",
-    "url": "https://raw.githubusercontent.com/smarty-srb/smarty-releases/main/firmware/gateway_gen3/smarty_gateway_gen3_2.19.21.bin",
-    "md5": "9b96bbd7ea65c780238d0db2d8d6ad1c",
-    "size": 1706912,
-    "notes": "Dnevnik okidanja pravila; bolji rad bez interneta (vreme sa telefona)"
+    "version": "2.19.22",
+    "url": "https://raw.githubusercontent.com/smarty-srb/smarty-releases/main/firmware/gateway_gen3/smarty_gateway_gen3_2.19.22.bin",
+    "md5": "0ebedd36d367306135ce19f3f2367790",
+    "size": 1707712,
+    "notes": "Obavestenja se mogu iskljuciti po uredjaju"
   },
   "node_s": {
     "version": "2.2.0",
