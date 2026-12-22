@@ -21,11 +21,11 @@
     "notes": "H2 1.35: uredjaj koji je bio ugasen ispituje se ponovo cim se javi"
   },
   "gateway_gen3": {
-    "version": "2.19.20",
-    "url": "https://raw.githubusercontent.com/smarty-srb/smarty-releases/main/firmware/gateway_gen3/smarty_gateway_gen3_2.19.20.bin",
-    "md5": "7c1734011c324f801f8a20df55a75335",
-    "size": 1705328,
-    "notes": "Zigbee automatizacije i termostat rade i kad nema Wi-Fi mreze"
+    "version": "2.19.21",
+    "url": "https://raw.githubusercontent.com/smarty-srb/smarty-releases/main/firmware/gateway_gen3/smarty_gateway_gen3_2.19.21.bin",
+    "md5": "9b96bbd7ea65c780238d0db2d8d6ad1c",
+    "size": 1706912,
+    "notes": "Dnevnik okidanja pravila; bolji rad bez interneta (vreme sa telefona)"
   },
   "node_s": {
     "version": "2.2.0",
