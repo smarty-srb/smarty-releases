@@ -14,18 +14,18 @@
     "notes": "Panel 1.1.9: belezi razlog restarta (struja, watchdog, pad) i trajanje rada; prikaz u podesavanjima"
   },
   "zigbee_h2": {
-    "version": "1.35",
-    "url": "https://raw.githubusercontent.com/smarty-srb/smarty-releases/main/firmware/zigbee_h2/smarty_zb_h2_1.35.bin",
-    "md5": "ee36442e7fb66fa603c5da8f43c8782d",
-    "size": 812336,
-    "notes": "H2 1.35: uredjaj koji je bio ugasen ispituje se ponovo cim se javi"
+    "version": "1.36",
+    "url": "https://raw.githubusercontent.com/smarty-srb/smarty-releases/main/firmware/zigbee_h2/smarty_zb_h2_1.36.bin",
+    "md5": "29039af375b360794765c3e9cd65647b",
+    "size": 862096,
+    "notes": "H2 1.36: do 128 Zigbee uredjaja, Tuya magic packet pri uparivanju"
   },
   "gateway_gen3": {
-    "version": "2.19.24",
-    "url": "https://raw.githubusercontent.com/smarty-srb/smarty-releases/main/firmware/gateway_gen3/smarty_gateway_gen3_2.19.24.bin",
-    "md5": "efa57ab85b95c67e1afb03c891b614a6",
-    "size": 1791216,
-    "notes": "Grupe i povezani uredjaji (rade bez interneta), tasteri na Node S"
+    "version": "2.19.25",
+    "url": "https://raw.githubusercontent.com/smarty-srb/smarty-releases/main/firmware/gateway_gen3/smarty_gateway_gen3_2.19.25.bin",
+    "md5": "3d6cf1c6557f53a962d07558892797da",
+    "size": 1791424,
+    "notes": "Do 128 Zigbee uredjaja; ispravka potvrda komandi kod grupa i scena"
   },
   "node_s": {
     "version": "2.2.0",
