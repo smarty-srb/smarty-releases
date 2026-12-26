@@ -21,11 +21,11 @@
     "notes": "H2 1.35: uredjaj koji je bio ugasen ispituje se ponovo cim se javi"
   },
   "gateway_gen3": {
-    "version": "2.19.23",
-    "url": "https://raw.githubusercontent.com/smarty-srb/smarty-releases/main/firmware/gateway_gen3/smarty_gateway_gen3_2.19.23.bin",
-    "md5": "6c7c0c32514e098172425681b9abd63c",
-    "size": 1779728,
-    "notes": "OTA proverava sertifikat servera i adresu"
+    "version": "2.19.24",
+    "url": "https://raw.githubusercontent.com/smarty-srb/smarty-releases/main/firmware/gateway_gen3/smarty_gateway_gen3_2.19.24.bin",
+    "md5": "efa57ab85b95c67e1afb03c891b614a6",
+    "size": 1791216,
+    "notes": "Grupe i povezani uredjaji (rade bez interneta), tasteri na Node S"
   },
   "node_s": {
     "version": "2.2.0",
