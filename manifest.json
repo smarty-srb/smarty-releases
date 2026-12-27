@@ -21,11 +21,11 @@
     "notes": "H2 1.36: do 128 Zigbee uredjaja, Tuya magic packet pri uparivanju"
   },
   "gateway_gen3": {
-    "version": "2.19.25",
-    "url": "https://raw.githubusercontent.com/smarty-srb/smarty-releases/main/firmware/gateway_gen3/smarty_gateway_gen3_2.19.25.bin",
-    "md5": "3d6cf1c6557f53a962d07558892797da",
-    "size": 1791424,
-    "notes": "Do 128 Zigbee uredjaja; ispravka potvrda komandi kod grupa i scena"
+    "version": "2.19.26",
+    "url": "https://raw.githubusercontent.com/smarty-srb/smarty-releases/main/firmware/gateway_gen3/smarty_gateway_gen3_2.19.26.bin",
+    "md5": "a24be3e487ad4d394134c07787d27464",
+    "size": 1792336,
+    "notes": "Vremenske automatizacije i raspored releja rade na Gateway-u; do 32 pravila"
   },
   "node_s": {
     "version": "2.2.0",
