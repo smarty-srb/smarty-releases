@@ -21,11 +21,11 @@
     "notes": "H2 1.36: do 128 Zigbee uredjaja, Tuya magic packet pri uparivanju"
   },
   "gateway_gen3": {
-    "version": "2.19.27",
-    "url": "https://raw.githubusercontent.com/smarty-srb/smarty-releases/main/firmware/gateway_gen3/smarty_gateway_gen3_2.19.27.bin",
-    "md5": "79b82f449d5437546b052bac3f48debd",
-    "size": 1792304,
-    "notes": "Ispravka nadogradnje preko mreze (memorija); vremenske automatizacije na Gateway-u"
+    "version": "2.19.28",
+    "url": "https://raw.githubusercontent.com/smarty-srb/smarty-releases/main/firmware/gateway_gen3/smarty_gateway_gen3_2.19.28.bin",
+    "md5": "c9d4e8fe461024fd8f42afd248f42b55",
+    "size": 1792416,
+    "notes": "Odlozeno gasenje ne otkazuje ga otvaranje aplikacije i radi i posle restarta Gateway-a"
   },
   "node_s": {
     "version": "2.2.0",
